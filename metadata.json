@@ -1,0 +1,7 @@
+{
+  "name": "PositiveVibes Video Feed",
+  "description": "A social media application inspired by TikTok that features only HD quality videos and enforces a positive-only comment section using AI moderation. Experience a feed of vibrant content and uplifting interactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
